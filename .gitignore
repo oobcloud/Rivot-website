@@ -81,3 +81,8 @@ memory/test_credentials.md
 # Mobile development
 android-sdk/rivot_optimized.zip
 html.zip
+-e 
+# Environment files
+*.env
+*.env.*
+rivot_optimized.zip
